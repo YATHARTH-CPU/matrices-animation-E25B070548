@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>6-Scene Storyboard — Matrices &amp; Matrix Operations (E25B070548)</title>
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 10mm 12mm;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #1e293b;
+      margin: 0;
+      padding: 0;
+      font-size: 10px;
+      line-height: 1.36;
+      background: #ffffff;
+    }
+    .header {
+      border-top: 4px solid #0f294a;
+      border-bottom: 1.5px solid #cbd5e1;
+      padding: 7px 0 8px;
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 12px;
+    }
+    .course {
+      font-size: 8.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #0369a1;
+      text-transform: uppercase;
+      margin-bottom: 2px;
+    }
+    h1 {
+      font-size: 17.5px;
+      margin: 0;
+      color: #0f294a;
+    }
+    .subtitle {
+      font-size: 10px;
+      color: #475569;
+      margin-top: 2px;
+    }
+    .meta {
+      text-align: right;
+      font-size: 9.5px;
+      color: #334155;
+      line-height: 1.45;
+      white-space: nowrap;
+    }
+    .meta strong { color: #0f294a; }
+    .objective-box {
+      background: #f1f5f9;
+      border-left: 4px solid #0284c7;
+      padding: 6px 10px;
+      margin-bottom: 8px;
+      border-radius: 0 4px 4px 0;
+    }
+    .objective-box .label {
+      font-size: 8.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #0369a1;
+      letter-spacing: 0.05em;
+      margin-bottom: 1px;
+    }
+    .objective-box p {
+      margin: 0;
+      font-style: italic;
+      color: #0f172a;
+      font-size: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 8px;
+    }
+    th {
+      background: #0f294a;
+      color: #ffffff;
+      text-align: left;
+      padding: 5px 7px;
+      font-size: 9.8px;
+      font-weight: 600;
+    }
+    td {
+      border: 1px solid #cbd5e1;
+      padding: 5px 7px;
+      vertical-align: top;
+    }
+    tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+    .scene-col { width: 17%; font-weight: 700; color: #0f294a; }
+    .time-badge {
+      display: inline-block;
+      margin-top: 4px;
+      padding: 1px 6px;
+      background: #e0f2fe;
+      color: #0369a1;
+      border-radius: 3px;
+      font-size: 9.5px;
+      font-weight: 600;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .purpose-col { width: 19%; color: #334155; }
+    .plan-col { width: 64%; }
+    .plan-col ul {
+      margin: 0;
+      padding-left: 15px;
+    }
+    .plan-col li {
+      margin-bottom: 2px;
+    }
+    .math {
+      font-family: "Times New Roman", Georgia, serif;
+      font-style: italic;
+      background: #eef2ff;
+      padding: 0 3px;
+      border-radius: 2px;
+    }
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 8px;
+    }
+    .card {
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+      padding: 8px 10px;
+      background: #fafafa;
+    }
+    .card h3 {
+      margin: 0 0 4px 0;
+      font-size: 10.5px;
+      color: #0f294a;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .card p, .card ul {
+      margin: 0;
+      font-size: 10px;
+      color: #334155;
+    }
+    .card ul { padding-left: 14px; }
+    .footer {
+      margin-top: 10px;
+      border-top: 1px solid #e2e8f0;
+      padding-top: 5px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 9px;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div>
+      <div class="course">Linear Algebra and Calculus (M3) &bull; Internal Assessment (10%)</div>
+      <h1>6-Scene Storyboard: Matrices &amp; Matrix Operations</h1>
+      <div class="subtitle">Project Option 1: Visual Mathematical Animation Video (4 Minutes / 1080p 16:9)</div>
+    </div>
+    <div class="meta">
+      <div><strong>Student:</strong> Yatharth Jaiswal</div>
+      <div><strong>Student ID:</strong> E25B070548</div>
+      <div><strong>Tooling:</strong> HTML5 Canvas + Python + FFmpeg</div>
+    </div>
+  </div>
+
+  <div class="objective-box">
+    <div class="label">One-Sentence Learning Objective</div>
+    <p>"By the end of this video, the viewer will be able to represent structured data and linear transformations using matrices, perform addition, scalar multiplication, and matrix multiplication step by step, and interpret matrix multiplication geometrically as composing transformations."</p>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Scene &amp; Timing</th>
+        <th>Purpose</th>
+        <th>Visual, Narration &amp; Math Plan</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="scene-col">
+          1. Hook / Context<br/>
+          <span class="time-badge">0:00 – 0:34</span>
+        </td>
+        <td class="purpose-col">
+          Opening frame identification; spark curiosity by connecting data tables and 2D motion.
+        </td>
+        <td class="plan-col">
+          <ul>
+            <li><strong>Opening Frame (0:00–0:08):</strong> Clean dark-slate title frame displaying course, topic, <em>Yatharth Jaiswal</em>, and <em>E25B070548</em>.</li>
+            <li><strong>Visual Hook (0:08–0:30):</strong> Side-by-side comparison of a 2&times;3 retail sales table and a rotating/scaling 2D geometric shape on a grid.</li>
+            <li><strong>Guiding Question:</strong> <em>"How can a single grid of numbers store complex data AND reshape space?"</em></li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td class="scene-col">
+          2. Concept Introduction<br/>
+          <span class="time-badge">0:34 – 1:05</span>
+        </td>
+        <td class="purpose-col">
+          Define matrix, dimensions <span class="math">m &times; n</span>, entry notation <span class="math">a<sub>ij</sub></span>, and learning goal.
+        </td>
+        <td class="plan-col">
+          <ul>
+            <li>State learning goal clearly and define matrix <span class="math">A &isin; &Ropf;<sup>m&times;n</sup></span>.</li>
+            <li>Animate a 2&times;3 matrix <span class="math">A = [[2, -1, 4], [0, 5, 3]]</span> with horizontal cyan row highlights (2 rows) and vertical amber column highlights (3 columns).</li>
+            <li>Crosshair sweep isolates <span class="math">a<sub>12</sub> = -1</span> and <span class="math">a<sub>23</sub> = 3</span>, reinforcing the <strong>Row-then-Column</strong> indexing rule.</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td class="scene-col">
+          3. Visual Intuition<br/>
+          <span class="time-badge">1:05 – 2:10</span>
+        </td>
+        <td class="purpose-col">
+          Build algebraic and geometric intuition for addition, scaling, and basis vectors before multiplication.
+        </td>
+        <td class="plan-col">
+          <ul>
+            <li><strong>Matrix Addition:</strong> Animate matching entries of <span class="math">[[1,3],[2,0]] + [[4,-1],[1,5]] = [[5,2],[3,5]]</span>; briefly show why mismatched dimensions (2&times;2 + 2&times;3) are undefined.</li>
+            <li><strong>Scalar Multiplication:</strong> Animate <span class="math">2A = [[2,6],[4,0]]</span> paired with vector length doubling in 2D space.</li>
+            <li><strong>Bridge to Multiplication:</strong> Introduce the 2D coordinate grid with basis vectors <span class="math">i&#770; = (1,0)</span> and <span class="math">j&#770; = (0,1)</span> as columns of a transformation matrix.</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td class="scene-col">
+          4. Worked Example<br/>
+          <span class="time-badge">2:10 – 3:16</span>
+        </td>
+        <td class="purpose-col">
+          Demonstrate dimension compatibility, step-by-step dot products, and non-commutativity.
+        </td>
+        <td class="plan-col">
+          <ul>
+            <li><strong>Compatibility Rule:</strong> Animate <span class="math">(m &times; n)(n &times; p) = m &times; p</span> puzzle-locking inner dimensions.</li>
+            <li><strong>Step-by-Step Multiplication:</strong> Compute <span class="math">AB</span> for <span class="math">A = [[2,1],[0,3]]</span> and <span class="math">B = [[1,-1],[2,4]]</span>.</li>
+            <li>Highlight each row of <span class="math">A</span> (cyan) &times; column of <span class="math">B</span> (amber) sequentially: <span class="math">c<sub>11</sub>=4</span>, <span class="math">c<sub>12</sub>=2</span>, <span class="math">c<sub>21</sub>=6</span>, <span class="math">c<sub>22</sub>=12</span>.</li>
+            <li><strong>Order Matters:</strong> Compute <span class="math">BA = [[2,-2],[4,14]]</span> side-by-side to prove <span class="math">AB &ne; BA</span>.</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td class="scene-col">
+          5. Interpretation<br/>
+          <span class="time-badge">3:16 – 3:46</span>
+        </td>
+        <td class="purpose-col">
+          Connect algebraic entries of <span class="math">AB</span> directly to geometric composition on the 2D grid.
+        </td>
+        <td class="plan-col">
+          <ul>
+            <li>Start with the unit square (<span class="math">i&#770;, j&#770;</span>) on a labeled 2D grid.</li>
+            <li><strong>Step 1 (Apply B):</strong> Smoothly deform grid so <span class="math">i&#770; &rarr; (1, 2)</span> and <span class="math">j&#770; &rarr; (-1, 4)</span>.</li>
+            <li><strong>Step 2 (Apply A):</strong> Deform the warped grid under <span class="math">A</span> so vectors land at <span class="math">(4, 6)</span> and <span class="math">(2, 12)</span>.</li>
+            <li>Highlight that these final coordinates match the columns of <span class="math">AB = [[4,2],[6,12]]</span>, proving <span class="math">AB</span> means "apply <span class="math">B</span> first, then <span class="math">A</span>".</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td class="scene-col">
+          6. Summary &amp; Credits<br/>
+          <span class="time-badge">3:46 – 4:05</span>
+        </td>
+        <td class="purpose-col">
+          Reinforce 3 core takeaways and display references, music credit, and AI disclosure.
+        </td>
+        <td class="plan-col">
+          <ul>
+            <li><strong>3 Core Takeaways (3:40–3:52):</strong> (1) Structure &amp; indexing <span class="math">a<sub>ij</sub></span>, (2) Entry-wise addition &amp; scaling, (3) Matrix multiplication as transformation composition (<span class="math">AB &ne; BA</span>).</li>
+            <li><strong>Closing Frame (3:52–4:00):</strong> Student info, references (Strang; 3Blue1Brown), original Python ambient music credit, and AI assistance disclosure.</li>
+          </ul>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="bottom-grid">
+    <div class="card">
+      <h3>Visual &amp; Audio Design Choices</h3>
+      <ul>
+        <li>Clean dark-slate canvas (<span class="math">#0b1120</span>) for high 1080p contrast.</li>
+        <li>Consistent color coding: <strong>Cyan</strong> for rows / <span class="math">i&#770;</span>, <strong>Amber</strong> for columns / <span class="math">j&#770;</span>, <strong>Emerald</strong> for results.</li>
+        <li>Subtle procedural ambient music (~15% volume beneath voice narration).</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Mathematical Verification &amp; Disclosures</h3>
+      <p>
+        Every numerical example (<span class="math">A+B</span>, <span class="math">2A</span>, <span class="math">AB</span>, <span class="math">BA</span>, and basis vector images) was verified by hand and checked against determinants (<span class="math">det(A)&middot;det(B) = 6&times;6 = 36 = det(AB)</span>). AI tools (Antigravity / Gemini) assisted with scripting, storyboard formatting, and animation code.
+      </p>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>M3 Internal Assessment (10%) &bull; Animation Video Storyboard</span>
+    <span>Yatharth Jaiswal (E25B070548) &bull; Matrices &amp; Matrix Operations</span>
+  </div>
+</body>
+</html>
